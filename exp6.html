@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+ <title>Grade Calculator</title>
+ <style>
+body{
+ font-family: Arial, Helvetica, sans-serif;
+ background-color:#f2f2f2;
+
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ height: 100vh;
+ margin: 0;
+}
+.container{
+ width: 400px;
+ padding: 25px;
+ background-color: white;
+ border-radius: 10px;
+ box-shadow: 0px 0px 20px gray;
+ text-align: center;
+}
+h1{
+ color:#333;
+ text-decoration-line: underline;
+}
+h3{
+ color:#555;
+}
+input{
+ width:40%;
+ padding:10px;
+ margin-top:10px;
+ border:1px solid #ccc;
+ border-radius:5px;
+}
+button{
+ margin-top:15px;
+ padding:10px 20px;
+ background-color:#007bff;
+ color:white;
+ border:none;
+ border-radius:5px;
+ cursor:pointer;
+}
+button:hover{
+ background-color:#0056b3;
+}
+#Result{
+ margin-top:20px;
+ font-size:18px;
+ font-weight:bold;
+ color: red;
+}
+ </style>
+</head>
+<body>
+ <div class="container">
+<h1>Grade Calculator</h1>
+<h3>Enter the number of subjects</h3>
+<form action="#">
+ <input type="number" id="subjects" />
+</form>
+<button onclick="calculateResult()">Calculate Result</button>
+<div id="Result"></div>
+<script src="exp1.js"></script>
+</div>
+</body>
+</htm
